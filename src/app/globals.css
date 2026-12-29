@@ -1,26 +1,68 @@
 @import "tailwindcss";
 
 :root {
+  /* Rovano-inspired Light Mode Surfaces */
   --background: #ffffff;
-  --foreground: #171717;
+  --surface-concrete: #e5e7e6;
+  --surface-muted: #f2f3f2;
+  --surface-dark: #111213;
+  --surface-dark-elevated: #1d1f21;
+
+  /* Hairline Borders */
+  --border: rgba(15, 16, 17, 0.14);
+  --border-strong: #0f1011;
+  --border-dark: rgba(255, 255, 255, 0.14);
+
+  /* High-Contrast Typography */
+  --foreground: #0f1011;
+  --foreground-body: #4a4e52;
+  --foreground-muted: #5f6367;
+  --foreground-on-dark-muted: #a2a7ab;
+
+  /* Autobox Brand Accent (#FC3536) & Editorial Sky Highlight */
+  --accent: #fc3536;
+  --accent-hover: #e12627;
+  --accent-soft: #fff1f1;
+  --accent-foreground: #ffffff;
+  --highlight-sky: #bad8f1;
+
+  /* Status */
+  --success: #16a34a;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-concrete: var(--surface-concrete);
+  --color-surface-muted: var(--surface-muted);
+  --color-dark: var(--surface-dark);
+  --color-dark-elevated: var(--surface-dark-elevated);
+
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-border-dark: var(--border-dark);
+
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-body: var(--foreground-body);
+  --color-muted: var(--foreground-muted);
+  --color-on-dark-muted: var(--foreground-on-dark-muted);
+
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-sky-chip: var(--highlight-sky);
+  --color-success: var(--success);
+
+  --font-sans: var(--font-archivo), var(--font-inter), sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
+  background: var(--surface-concrete);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-archivo), var(--font-inter), Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
