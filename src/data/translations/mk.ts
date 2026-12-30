@@ -25,23 +25,30 @@ export const mk: TranslationDictionary = {
       "Комплетни механичарски услуги, компјутерска дијагностика и Hunter Engineering 3D ласерска реглажа за патнички возила, SUV, комбиња и лесни пикапи.",
     primaryCta: "Јавете се во Autobox Garage",
     secondaryCta: "Насоки за возење",
-    floatingLiveBadge: "Hunter Engineering · 99.99% Прецизност",
-    floatingSkyChip: "Шлеп Служба · Гостивар и Околина",
     slides: [
       {
         id: "alignment",
         label: "3D Ласерска Реглажа",
         alt: "Hunter Engineering 3D ласерска реглажа во Autobox Garage",
+        topBadge: "Hunter Engineering · 99.99% Прецизност",
+        bottomBadge: "Ласерска Калибрација на 4 Тркала",
+        href: "#alignment",
       },
       {
         id: "mechanic",
         label: "Механичарски Услуги",
         alt: "Професионални механичарски поправки и дијагностика",
+        topBadge: "OBD Дијагностика · Мотор и Сопирачки",
+        bottomBadge: "DPF Чистење и Комплетен Сервис",
+        href: "#services",
       },
       {
         id: "towing",
         label: "Шлеп Служба",
         alt: "Шлеп возило на Autobox Garage со едно патничко возило",
+        topBadge: "24/7 Помош на Пат",
+        bottomBadge: "Шлеп Служба · Гостивар и Околина",
+        href: "#towing",
       },
     ],
     kpis: [

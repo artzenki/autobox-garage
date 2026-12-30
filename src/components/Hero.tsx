@@ -69,25 +69,26 @@ export function Hero() {
                     sizes="(max-width: 1280px) 100vw, 1080px"
                     className="object-contain"
                   />
+
+                  {/* Top-left White Floating Status Badge (per slide) */}
+                  <div className="absolute top-[16%] left-[4%] z-20 inline-flex items-center gap-2.5 bg-background px-3.5 py-2 shadow-[0_8px_24px_rgba(15,16,17,0.1)] sm:top-[20%] sm:left-[12%] sm:px-4 sm:py-2.5">
+                    <span className="h-2 w-2 rounded-full bg-accent" />
+                    <span className="text-[11px] font-medium tracking-[-0.01em] text-foreground sm:text-sm">
+                      {slide.topBadge}
+                    </span>
+                  </div>
+
+                  {/* Bottom-right Accent Chip (per slide) */}
+                  <a
+                    href={slide.href}
+                    tabIndex={isActive ? 0 : -1}
+                    className="absolute right-[4%] bottom-[12%] z-20 inline-flex items-center gap-2 bg-accent px-3.5 py-2 text-[11px] font-medium tracking-[-0.01em] text-accent-foreground transition-colors hover:bg-accent-hover sm:right-[6%] sm:bottom-[16%] sm:px-4 sm:py-2.5 sm:text-sm"
+                  >
+                    {slide.bottomBadge}
+                  </a>
                 </div>
               );
             })}
-
-            {/* Top-left White Floating Status Badge (kept identical across slides) */}
-            <div className="absolute top-[16%] left-[4%] z-20 inline-flex items-center gap-2.5 bg-background px-3.5 py-2 shadow-[0_8px_24px_rgba(15,16,17,0.1)] sm:top-[20%] sm:left-[12%] sm:px-4 sm:py-2.5">
-              <span className="h-2 w-2 rounded-full bg-accent" />
-              <span className="text-[11px] font-medium tracking-[-0.01em] text-foreground sm:text-sm">
-                {t.hero.floatingLiveBadge}
-              </span>
-            </div>
-
-            {/* Bottom-right Accent Chip (kept identical across slides) */}
-            <a
-              href="#towing"
-              className="absolute right-[4%] bottom-[12%] z-20 inline-flex items-center gap-2 bg-accent px-3.5 py-2 text-[11px] font-medium tracking-[-0.01em] text-accent-foreground transition-colors hover:bg-accent-hover sm:right-[6%] sm:bottom-[16%] sm:px-4 sm:py-2.5 sm:text-sm"
-            >
-              {t.hero.floatingSkyChip}
-            </a>
           </div>
 
           {/* Minimal Rovano-style Slide Selector Bar */}

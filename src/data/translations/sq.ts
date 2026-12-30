@@ -25,23 +25,30 @@ export const sq: TranslationDictionary = {
       "Kujdes i plotë mekanik, diagnostikë kompjuterike dhe reglaj 3D me laser Hunter Engineering për vetura, SUV, furgona dhe kamionçina të lehta.",
     primaryCta: "Telefono Autobox Garage",
     secondaryCta: "Merr Drejtimin",
-    floatingLiveBadge: "Hunter Engineering · 99.99% Saktësi",
-    floatingSkyChip: "Karrotrec · Gostivar & Rrethinë",
     slides: [
       {
         id: "alignment",
         label: "Reglaj 3D me Laser",
         alt: "Reglaj 3D me laser Hunter Engineering në Autobox Garage",
+        topBadge: "Hunter Engineering · 99.99% Saktësi",
+        bottomBadge: "Kalibrim 4 Rrota me Laser",
+        href: "#alignment",
       },
       {
         id: "mechanic",
         label: "Punë Mekanike",
         alt: "Riparime mekanike profesionale dhe diagnostikë motori",
+        topBadge: "Diagnostikë OBD · Motor & Frena",
+        bottomBadge: "Pastrim DPF & Servis i Plotë",
+        href: "#services",
       },
       {
         id: "towing",
         label: "Karrotrec",
         alt: "Karrotrec i Autobox Garage me një veturë të ngarkuar",
+        topBadge: "Ndihmë Rrugore 24/7",
+        bottomBadge: "Karrotrec · Gostivar & Rrethinë",
+        href: "#towing",
       },
     ],
     kpis: [

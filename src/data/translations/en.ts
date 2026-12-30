@@ -25,23 +25,30 @@ export const en: TranslationDictionary = {
       "Full-service mechanical care, computerized diagnostics, and Hunter Engineering 3D laser tire alignment for passenger cars, SUVs, vans, and light pickups.",
     primaryCta: "Call Autobox Garage",
     secondaryCta: "Get Directions",
-    floatingLiveBadge: "Hunter Engineering · 99.99% Precision",
-    floatingSkyChip: "Car Towing · Gostivar & Area",
     slides: [
       {
         id: "alignment",
         label: "3D Tire Alignment",
         alt: "Hunter Engineering 3D laser tire alignment service at Autobox Garage",
+        topBadge: "Hunter Engineering · 99.99% Precision",
+        bottomBadge: "4-Wheel Laser Calibration",
+        href: "#alignment",
       },
       {
         id: "mechanic",
         label: "Mechanic Work",
         alt: "Professional automotive mechanical repair and engine diagnostics",
+        topBadge: "OBD Diagnostics · Engine & Brakes",
+        bottomBadge: "DPF Cleaning & Full Service",
+        href: "#services",
       },
       {
         id: "towing",
         label: "Car Towing",
         alt: "Autobox Garage flatbed tow truck carrying a single passenger car",
+        topBadge: "24/7 Roadside Assistance",
+        bottomBadge: "Car Towing · Gostivar & Area",
+        href: "#towing",
       },
     ],
     kpis: [

@@ -25,23 +25,30 @@ export const tr: TranslationDictionary = {
       "Binek araçlar, SUV'lar, panelvanlar ve hafif pikaplar için tam kapsamlı mekanik bakım, bilgisayarlı arıza tespiti ve Hunter Engineering 3D lazer rot ayarı.",
     primaryCta: "Autobox Garage'ı Ara",
     secondaryCta: "Yol Tarifi Al",
-    floatingLiveBadge: "Hunter Engineering · %99.99 Hassasiyet",
-    floatingSkyChip: "Oto Çekici · Gostivar & Çevresi",
     slides: [
       {
         id: "alignment",
         label: "3D Lazer Rot Ayarı",
         alt: "Autobox Garage Hunter Engineering 3D lazer rot ayarı",
+        topBadge: "Hunter Engineering · %99.99 Hassasiyet",
+        bottomBadge: "4 Tekerlek Lazer Kalibrasyon",
+        href: "#alignment",
       },
       {
         id: "mechanic",
         label: "Mekanik Bakım",
         alt: "Profesyonel oto mekanik onarım ve motor bakımı",
+        topBadge: "OBD Arıza Tespiti · Motor & Fren",
+        bottomBadge: "DPF Temizliği & Tam Bakım",
+        href: "#services",
       },
       {
         id: "towing",
         label: "Oto Çekici",
         alt: "Autobox Garage tek araç taşıyan oto çekici",
+        topBadge: "7/24 Yol Yardım Desteği",
+        bottomBadge: "Oto Çekici · Gostivar & Çevresi",
+        href: "#towing",
       },
     ],
     kpis: [

@@ -44,12 +44,13 @@ export interface TranslationDictionary {
     subheadline: string;
     primaryCta: string;
     secondaryCta: string;
-    floatingLiveBadge: string;
-    floatingSkyChip: string;
     slides: {
       id: "towing" | "alignment" | "mechanic";
       label: string;
       alt: string;
+      topBadge: string;
+      bottomBadge: string;
+      href: string;
     }[];
     kpis: KpiRow[];
     towingQuickTitle: string;
