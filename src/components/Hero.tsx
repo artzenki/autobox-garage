@@ -51,7 +51,6 @@ export function Hero() {
           <div className="relative aspect-[16/9] w-full overflow-hidden bg-concrete">
             {slides.map((slide, index) => {
               const isActive = index === activeIndex;
-              const isCutout = slide.id === "towing";
               return (
                 <div
                   key={slide.id}
@@ -68,11 +67,8 @@ export function Hero() {
                     fill
                     priority={index === 0}
                     sizes="(max-width: 1280px) 100vw, 1080px"
-                    className={isCutout ? "object-contain" : "object-cover"}
+                    className="object-contain"
                   />
-                  {!isCutout && (
-                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-black/10" />
-                  )}
                 </div>
               );
             })}
