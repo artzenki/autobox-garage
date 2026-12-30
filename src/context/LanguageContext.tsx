@@ -15,7 +15,7 @@ import {
   type TranslationDictionary,
 } from "@/data/translations";
 
-const STORAGE_KEY = "autobox-garage-locale";
+const STORAGE_KEY = "autobox-garage-locale-v2";
 
 interface LanguageContextValue {
   locale: Locale;

@@ -6,9 +6,9 @@ import type { Locale, TranslationDictionary } from "./types";
 
 export type { Locale, ServiceCopy, TranslationDictionary } from "./types";
 
-export const DEFAULT_LOCALE: Locale = "en";
+export const DEFAULT_LOCALE: Locale = "sq";
 
-export const SUPPORTED_LOCALES: readonly Locale[] = ["en", "sq", "mk", "tr"] as const;
+export const SUPPORTED_LOCALES: readonly Locale[] = ["sq", "mk", "tr", "en"] as const;
 
 export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
   en,
