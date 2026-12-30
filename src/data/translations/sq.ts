@@ -29,11 +29,6 @@ export const sq: TranslationDictionary = {
     floatingSkyChip: "Karrotrec · Gostivar & Rrethinë",
     slides: [
       {
-        id: "towing",
-        label: "Karrotrec",
-        alt: "Karrotrec i Autobox Garage me një veturë të ngarkuar",
-      },
-      {
         id: "alignment",
         label: "Reglaj 3D me Laser",
         alt: "Reglaj 3D me laser Hunter Engineering në Autobox Garage",
@@ -42,6 +37,11 @@ export const sq: TranslationDictionary = {
         id: "mechanic",
         label: "Punë Mekanike",
         alt: "Riparime mekanike profesionale dhe diagnostikë motori",
+      },
+      {
+        id: "towing",
+        label: "Karrotrec",
+        alt: "Karrotrec i Autobox Garage me një veturë të ngarkuar",
       },
     ],
     kpis: [

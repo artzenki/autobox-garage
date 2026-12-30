@@ -29,11 +29,6 @@ export const mk: TranslationDictionary = {
     floatingSkyChip: "Шлеп Служба · Гостивар и Околина",
     slides: [
       {
-        id: "towing",
-        label: "Шлеп Служба",
-        alt: "Шлеп возило на Autobox Garage со едно патничко возило",
-      },
-      {
         id: "alignment",
         label: "3D Ласерска Реглажа",
         alt: "Hunter Engineering 3D ласерска реглажа во Autobox Garage",
@@ -42,6 +37,11 @@ export const mk: TranslationDictionary = {
         id: "mechanic",
         label: "Механичарски Услуги",
         alt: "Професионални механичарски поправки и дијагностика",
+      },
+      {
+        id: "towing",
+        label: "Шлеп Служба",
+        alt: "Шлеп возило на Autobox Garage со едно патничко возило",
       },
     ],
     kpis: [

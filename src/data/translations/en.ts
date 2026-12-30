@@ -29,11 +29,6 @@ export const en: TranslationDictionary = {
     floatingSkyChip: "Car Towing · Gostivar & Area",
     slides: [
       {
-        id: "towing",
-        label: "Car Towing",
-        alt: "Autobox Garage flatbed tow truck carrying a single passenger car",
-      },
-      {
         id: "alignment",
         label: "3D Tire Alignment",
         alt: "Hunter Engineering 3D laser tire alignment service at Autobox Garage",
@@ -42,6 +37,11 @@ export const en: TranslationDictionary = {
         id: "mechanic",
         label: "Mechanic Work",
         alt: "Professional automotive mechanical repair and engine diagnostics",
+      },
+      {
+        id: "towing",
+        label: "Car Towing",
+        alt: "Autobox Garage flatbed tow truck carrying a single passenger car",
       },
     ],
     kpis: [

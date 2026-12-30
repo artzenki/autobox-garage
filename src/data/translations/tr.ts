@@ -29,11 +29,6 @@ export const tr: TranslationDictionary = {
     floatingSkyChip: "Oto Çekici · Gostivar & Çevresi",
     slides: [
       {
-        id: "towing",
-        label: "Oto Çekici",
-        alt: "Autobox Garage tek araç taşıyan oto çekici",
-      },
-      {
         id: "alignment",
         label: "3D Lazer Rot Ayarı",
         alt: "Autobox Garage Hunter Engineering 3D lazer rot ayarı",
@@ -42,6 +37,11 @@ export const tr: TranslationDictionary = {
         id: "mechanic",
         label: "Mekanik Bakım",
         alt: "Profesyonel oto mekanik onarım ve motor bakımı",
+      },
+      {
+        id: "towing",
+        label: "Oto Çekici",
+        alt: "Autobox Garage tek araç taşıyan oto çekici",
       },
     ],
     kpis: [
