@@ -46,6 +46,11 @@ export interface TranslationDictionary {
     secondaryCta: string;
     floatingLiveBadge: string;
     floatingSkyChip: string;
+    slides: {
+      id: "towing" | "alignment" | "mechanic";
+      label: string;
+      alt: string;
+    }[];
     kpis: KpiRow[];
     towingQuickTitle: string;
     towingQuickSubtitle: string;

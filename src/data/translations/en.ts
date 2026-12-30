@@ -27,6 +27,23 @@ export const en: TranslationDictionary = {
     secondaryCta: "Get Directions",
     floatingLiveBadge: "Hunter Engineering · 99.99% Precision",
     floatingSkyChip: "Car Towing · Gostivar & Area",
+    slides: [
+      {
+        id: "towing",
+        label: "Car Towing",
+        alt: "Autobox Garage flatbed tow truck carrying a single passenger car",
+      },
+      {
+        id: "alignment",
+        label: "3D Tire Alignment",
+        alt: "Hunter Engineering 3D laser tire alignment service at Autobox Garage",
+      },
+      {
+        id: "mechanic",
+        label: "Mechanic Work",
+        alt: "Professional automotive mechanical repair and engine diagnostics",
+      },
+    ],
     kpis: [
       { value: "99.99%", label: "Hunter 3D laser accuracy" },
       { value: "8 Services", label: "Mechanical, OBD & towing" },

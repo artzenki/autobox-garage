@@ -27,6 +27,23 @@ export const mk: TranslationDictionary = {
     secondaryCta: "Насоки за возење",
     floatingLiveBadge: "Hunter Engineering · 99.99% Прецизност",
     floatingSkyChip: "Шлеп Служба · Гостивар и Околина",
+    slides: [
+      {
+        id: "towing",
+        label: "Шлеп Служба",
+        alt: "Шлеп возило на Autobox Garage со едно патничко возило",
+      },
+      {
+        id: "alignment",
+        label: "3D Ласерска Реглажа",
+        alt: "Hunter Engineering 3D ласерска реглажа во Autobox Garage",
+      },
+      {
+        id: "mechanic",
+        label: "Механичарски Услуги",
+        alt: "Професионални механичарски поправки и дијагностика",
+      },
+    ],
     kpis: [
       { value: "99.99%", label: "Hunter 3D ласерска точност" },
       { value: "8 Услуги", label: "Механика, OBD и шлеп" },

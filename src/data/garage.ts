@@ -66,6 +66,10 @@ export const GARAGE_CONFIG = {
     logo: "/images/autobox-logo.png",
     logoFooter: "/images/autobox-logo-white-stroke.png",
     hero: "/images/hero-tow-truck.png",
+    heroAlignment:
+      "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1600&q=80",
+    heroMechanic:
+      "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1600&q=80",
     alignment:
       "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1200&q=80",
     workshop:

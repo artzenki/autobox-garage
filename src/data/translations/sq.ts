@@ -27,6 +27,23 @@ export const sq: TranslationDictionary = {
     secondaryCta: "Merr Drejtimin",
     floatingLiveBadge: "Hunter Engineering · 99.99% Saktësi",
     floatingSkyChip: "Karrotrec · Gostivar & Rrethinë",
+    slides: [
+      {
+        id: "towing",
+        label: "Karrotrec",
+        alt: "Karrotrec i Autobox Garage me një veturë të ngarkuar",
+      },
+      {
+        id: "alignment",
+        label: "Reglaj 3D me Laser",
+        alt: "Reglaj 3D me laser Hunter Engineering në Autobox Garage",
+      },
+      {
+        id: "mechanic",
+        label: "Punë Mekanike",
+        alt: "Riparime mekanike profesionale dhe diagnostikë motori",
+      },
+    ],
     kpis: [
       { value: "99.99%", label: "Saktësi 3D me laser Hunter" },
       { value: "8 Shërbime", label: "Mekanikë, OBD & karrotrec" },

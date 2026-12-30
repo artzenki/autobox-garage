@@ -1,18 +1,40 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import { ArrowRight, Truck } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { GARAGE_CONFIG } from "@/data/garage";
 import { Eyebrow } from "./Eyebrow";
 
+const SLIDE_IMAGES = {
+  towing: GARAGE_CONFIG.images.hero,
+  alignment: GARAGE_CONFIG.images.heroAlignment,
+  mechanic: GARAGE_CONFIG.images.heroMechanic,
+} as const;
+
+const SLIDE_INTERVAL_MS = 5000;
+
 export function Hero() {
   const { t } = useLanguage();
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
+
+  const slides = t.hero.slides;
+
+  useEffect(() => {
+    if (isPaused) return;
+    const timer = window.setInterval(() => {
+      setActiveIndex((prev) => (prev + 1) % slides.length);
+    }, SLIDE_INTERVAL_MS);
+
+    return () => window.clearInterval(timer);
+  }, [isPaused, slides.length]);
 
   return (
     <section className="bg-concrete pt-10 pb-14 sm:pt-14 lg:pt-16 lg:pb-16">
       <div className="mx-auto max-w-[1280px] px-5 sm:px-8">
-        {/* Top Header Block: Eyebrow + Massive Display Headline (matches reference image 1) */}
+        {/* Top Header Block: Eyebrow + Massive Display Headline */}
         <div className="max-w-4xl">
           <Eyebrow>{t.hero.badge}</Eyebrow>
           <h1 className="mt-5 text-[44px] font-medium leading-[0.98] tracking-[-0.04em] text-foreground sm:text-[64px] lg:text-[84px] xl:text-[96px]">
@@ -20,33 +42,94 @@ export function Hero() {
           </h1>
         </div>
 
-        {/* Seamless Center Vehicle Showcase: Single-Car Flatbed Tow Truck with Autobox Logo */}
-        <div className="relative mx-auto mt-4 w-full max-w-[1080px] sm:mt-6">
-          <div className="relative aspect-[16/9] w-full">
-            <Image
-              src={GARAGE_CONFIG.images.hero}
-              alt="Autobox Garage flatbed tow truck carrying a single passenger car"
-              fill
-              priority
-              sizes="(max-width: 1280px) 100vw, 1080px"
-              className="object-contain"
-            />
+        {/* Center Crossfade Slider Showcase: Towing / 3D Tire Alignment / Mechanic Work */}
+        <div
+          className="relative mx-auto mt-4 w-full max-w-[1080px] sm:mt-6"
+          onMouseEnter={() => setIsPaused(true)}
+          onMouseLeave={() => setIsPaused(false)}
+        >
+          <div className="relative aspect-[16/9] w-full overflow-hidden bg-concrete">
+            {slides.map((slide, index) => {
+              const isActive = index === activeIndex;
+              const isCutout = slide.id === "towing";
+              return (
+                <div
+                  key={slide.id}
+                  aria-hidden={!isActive}
+                  className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
+                    isActive
+                      ? "z-10 opacity-100"
+                      : "pointer-events-none z-0 opacity-0"
+                  }`}
+                >
+                  <Image
+                    src={SLIDE_IMAGES[slide.id]}
+                    alt={slide.alt}
+                    fill
+                    priority={index === 0}
+                    sizes="(max-width: 1280px) 100vw, 1080px"
+                    className={isCutout ? "object-contain" : "object-cover"}
+                  />
+                  {!isCutout && (
+                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-black/10" />
+                  )}
+                </div>
+              );
+            })}
 
-            {/* Top-left White Floating Status Badge (Rovano signature) */}
-            <div className="absolute top-[16%] left-[4%] inline-flex items-center gap-2.5 bg-background px-3.5 py-2 shadow-[0_8px_24px_rgba(15,16,17,0.1)] sm:top-[20%] sm:left-[12%] sm:px-4 sm:py-2.5">
+            {/* Top-left White Floating Status Badge (kept identical across slides) */}
+            <div className="absolute top-[16%] left-[4%] z-20 inline-flex items-center gap-2.5 bg-background px-3.5 py-2 shadow-[0_8px_24px_rgba(15,16,17,0.1)] sm:top-[20%] sm:left-[12%] sm:px-4 sm:py-2.5">
               <span className="h-2 w-2 rounded-full bg-accent" />
               <span className="text-[11px] font-medium tracking-[-0.01em] text-foreground sm:text-sm">
                 {t.hero.floatingLiveBadge}
               </span>
             </div>
 
-            {/* Bottom-right Accent Chip */}
+            {/* Bottom-right Accent Chip (kept identical across slides) */}
             <a
               href="#towing"
-              className="absolute right-[4%] bottom-[12%] inline-flex items-center gap-2 bg-accent px-3.5 py-2 text-[11px] font-medium tracking-[-0.01em] text-accent-foreground transition-colors hover:bg-accent-hover sm:right-[6%] sm:bottom-[16%] sm:px-4 sm:py-2.5 sm:text-sm"
+              className="absolute right-[4%] bottom-[12%] z-20 inline-flex items-center gap-2 bg-accent px-3.5 py-2 text-[11px] font-medium tracking-[-0.01em] text-accent-foreground transition-colors hover:bg-accent-hover sm:right-[6%] sm:bottom-[16%] sm:px-4 sm:py-2.5 sm:text-sm"
             >
               {t.hero.floatingSkyChip}
             </a>
+          </div>
+
+          {/* Minimal Rovano-style Slide Selector Bar */}
+          <div
+            className="mt-4 grid grid-cols-3 gap-3"
+            role="tablist"
+            aria-label="Hero showcase slides"
+          >
+            {slides.map((slide, index) => {
+              const isActive = index === activeIndex;
+              return (
+                <button
+                  key={slide.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isActive}
+                  onClick={() => setActiveIndex(index)}
+                  className="group flex flex-col gap-2 text-left cursor-pointer focus:outline-none"
+                >
+                  <span
+                    className={`block h-[2px] w-full transition-colors duration-300 ${
+                      isActive
+                        ? "bg-accent"
+                        : "bg-border group-hover:bg-foreground/40"
+                    }`}
+                  />
+                  <span
+                    className={`text-xs font-medium tracking-[-0.01em] transition-colors sm:text-sm ${
+                      isActive
+                        ? "text-foreground"
+                        : "text-muted group-hover:text-foreground"
+                    }`}
+                  >
+                    0{index + 1}. {slide.label}
+                  </span>
+                </button>
+              );
+            })}
           </div>
         </div>
 

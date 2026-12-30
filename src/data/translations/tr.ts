@@ -27,6 +27,23 @@ export const tr: TranslationDictionary = {
     secondaryCta: "Yol Tarifi Al",
     floatingLiveBadge: "Hunter Engineering · %99.99 Hassasiyet",
     floatingSkyChip: "Oto Çekici · Gostivar & Çevresi",
+    slides: [
+      {
+        id: "towing",
+        label: "Oto Çekici",
+        alt: "Autobox Garage tek araç taşıyan oto çekici",
+      },
+      {
+        id: "alignment",
+        label: "3D Lazer Rot Ayarı",
+        alt: "Autobox Garage Hunter Engineering 3D lazer rot ayarı",
+      },
+      {
+        id: "mechanic",
+        label: "Mekanik Bakım",
+        alt: "Profesyonel oto mekanik onarım ve motor bakımı",
+      },
+    ],
     kpis: [
       { value: "%99.99", label: "Hunter 3D lazer hassasiyeti" },
       { value: "8 Hizmet", label: "Mekanik, OBD & çekici" },
