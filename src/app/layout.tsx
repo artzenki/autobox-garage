@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   keywords: [
     "Autobox Garage",
     "Auto servis Gostivar",
-    "Reglaj 3D me laser Gostivar",
+    "Kalibrim 3D me laser Gostivar",
     "Hunter Engineering 3D alignment",
     "Karrotrec Gostivar",
     "Pastrim DPF Gostivar",

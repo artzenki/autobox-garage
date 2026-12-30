@@ -56,10 +56,6 @@
   --font-sans: var(--font-archivo), var(--font-inter), sans-serif;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   background: var(--surface-concrete);
   color: var(--foreground);

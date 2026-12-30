@@ -25,7 +25,7 @@ export function Navbar() {
         {/* Brand Logo */}
         <a
           href="#"
-          className="flex shrink-0 items-center gap-3 focus:outline-none"
+          className="group flex shrink-0 items-center gap-3 transition-transform duration-200 hover:-translate-y-0.5 focus:outline-none"
           aria-label={GARAGE_CONFIG.name}
         >
           <Image
@@ -34,10 +34,10 @@ export function Navbar() {
             width={52}
             height={50}
             priority
-            className="h-11 w-auto object-contain lg:h-12"
+            className="h-11 w-auto object-contain transition-transform duration-200 group-hover:scale-105 lg:h-12"
           />
           <div className="hidden sm:block">
-            <span className="block text-lg font-bold leading-none tracking-[-0.03em] text-foreground">
+            <span className="block text-lg font-bold leading-none tracking-[-0.03em] text-foreground transition-colors group-hover:text-accent">
               Autobox
             </span>
             <span className="mt-0.5 block text-[11px] font-semibold uppercase tracking-[0.14em] text-accent">
@@ -55,7 +55,7 @@ export function Navbar() {
             <a
               key={item.href}
               href={item.href}
-              className="px-3.5 py-2 text-[15px] font-medium tracking-[-0.01em] text-foreground transition-colors hover:text-accent"
+              className="relative px-3.5 py-2 text-[15px] font-medium tracking-[-0.01em] text-foreground transition-colors duration-200 hover:text-accent after:absolute after:inset-x-3.5 after:bottom-0 after:h-[2px] after:origin-left after:scale-x-0 after:bg-accent after:transition-transform after:duration-200 hover:after:scale-x-100"
             >
               {item.label}
             </a>
@@ -68,29 +68,29 @@ export function Navbar() {
 
           <a
             href={GARAGE_CONFIG.contact.phoneHref}
-            className="hidden text-right xl:block"
+            className="group hidden text-right transition-colors xl:block"
           >
-            <span className="block text-xs text-muted">
+            <span className="block text-xs text-muted transition-colors group-hover:text-accent">
               {t.nav.callCaption}
             </span>
-            <span className="block text-[15px] font-semibold tracking-[-0.01em] text-foreground">
+            <span className="block text-[15px] font-semibold tracking-[-0.01em] text-foreground transition-colors group-hover:text-accent">
               {GARAGE_CONFIG.contact.phoneDisplay}
             </span>
           </a>
 
           <a
             href={GARAGE_CONFIG.contact.phoneHref}
-            className="hidden h-12 items-center gap-2 bg-accent px-5 text-[15px] font-semibold tracking-[-0.01em] text-accent-foreground transition-colors hover:bg-accent-hover md:inline-flex"
+            className="group hidden h-12 items-center gap-2 bg-accent px-5 text-[15px] font-semibold tracking-[-0.01em] text-accent-foreground transition-all duration-200 hover:-translate-y-0.5 hover:bg-foreground hover:text-background active:bg-foreground active:text-background md:inline-flex"
           >
             {t.nav.callNow}
-            <ArrowRight className="h-4 w-4" />
+            <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:-rotate-45" />
           </a>
 
           {/* Mobile Menu Toggle */}
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="inline-flex h-10 w-10 items-center justify-center border border-border bg-background text-foreground lg:hidden cursor-pointer"
+            className="inline-flex h-10 w-10 items-center justify-center border border-border bg-background text-foreground transition-colors hover:border-border-strong hover:bg-foreground hover:text-background lg:hidden cursor-pointer"
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileOpen}
           >
@@ -112,7 +112,7 @@ export function Navbar() {
                 key={item.href}
                 href={item.href}
                 onClick={() => setMobileOpen(false)}
-                className="py-3.5 text-base font-medium text-foreground transition-colors hover:text-accent"
+                className="py-3.5 text-base font-medium text-foreground transition-all duration-150 hover:pl-2 hover:text-accent"
               >
                 {item.label}
               </a>
@@ -121,10 +121,10 @@ export function Navbar() {
           <div className="mt-4 flex flex-col gap-2.5 pt-2">
             <a
               href={GARAGE_CONFIG.contact.phoneHref}
-              className="inline-flex h-12 w-full items-center justify-center gap-2 bg-accent px-5 text-[15px] font-semibold text-accent-foreground"
+              className="group inline-flex h-12 w-full items-center justify-center gap-2 bg-accent px-5 text-[15px] font-semibold text-accent-foreground transition-colors hover:bg-foreground hover:text-background active:bg-foreground active:text-background"
             >
               {t.nav.callNow} · {GARAGE_CONFIG.contact.phoneDisplay}
-              <ArrowRight className="h-4 w-4" />
+              <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:-rotate-45" />
             </a>
           </div>
         </div>

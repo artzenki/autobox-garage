@@ -5,13 +5,13 @@ export const sq: TranslationDictionary = {
   label: "SQ",
   nativeName: "Shqip",
   meta: {
-    title: "Autobox Garage | Auto Servis & Reglaj 3D me Laser në Gostivar",
+    title: "Autobox Garage | Auto Servis & Kalibrim 3D me Laser në Gostivar",
     description:
-      "Autobox Garage në Gostivar, Maqedonia e Veriut. Reglaj 3D me laser Hunter Engineering (99.99% saktësi), riparime motori, frena, pastrim DPF, diagnostikë OBD dhe karrotrec.",
+      "Autobox Garage në Gostivar, Maqedonia e Veriut. Kalibrim 3D me laser Hunter Engineering (99.99% saktësi), riparime motori, frena, pastrim DPF, diagnostikë OBD dhe karrotrec.",
   },
   nav: {
     services: "Shërbimet",
-    alignment: "Reglaj 3D",
+    alignment: "Kalibrim 3D",
     towing: "Karrotrec",
     directions: "Lokacioni",
     contact: "Kontakti",
@@ -20,16 +20,16 @@ export const sq: TranslationDictionary = {
   },
   hero: {
     badge: "Auto Servis · Gostivar, Maqedonia e Veriut",
-    headline: "Auto Servis Preciz & Reglaj 3D me Laser.",
+    headline: "Auto Servis Preciz & Kalibrim 3D me Laser.",
     subheadline:
-      "Kujdes i plotë mekanik, diagnostikë kompjuterike dhe reglaj 3D me laser Hunter Engineering për vetura, SUV, furgona dhe kamionçina të lehta.",
+      "Kujdes i plotë mekanik, diagnostikë kompjuterike dhe kalibrim 3D me laser Hunter Engineering për vetura, SUV, furgona dhe kamionçina të lehta.",
     primaryCta: "Telefono Autobox Garage",
     secondaryCta: "Merr Drejtimin",
     slides: [
       {
         id: "alignment",
-        label: "Reglaj 3D me Laser",
-        alt: "Reglaj 3D me laser Hunter Engineering në Autobox Garage",
+        label: "Kalibrim 3D me Laser",
+        alt: "Kalibrim 3D me laser Hunter Engineering në Autobox Garage",
         topBadge: "Hunter Engineering · 99.99% Saktësi",
         bottomBadge: "Kalibrim 4 Rrota me Laser",
         href: "#alignment",
@@ -62,7 +62,7 @@ export const sq: TranslationDictionary = {
   },
   alignment: {
     eyebrow: "Specialiteti Kryesor",
-    title: "Reglaj 3D me Laser nga Hunter Engineering.",
+    title: "Kalibrim 3D me Laser nga Hunter Engineering.",
     partnerBadge: "Teknologji nga Hunter Engineering Company",
     precisionStat: "99.99%",
     precisionLabel: "Saktësi e garantuar me laser",
@@ -94,20 +94,20 @@ export const sq: TranslationDictionary = {
           "E domosdoshme pas ndërrimit të frenave, amortizatorëve, krahëve apo gomave sezonale.",
       },
     ],
-    cta: "Rezervo Reglaj 3D",
+    cta: "Rezervo Kalibrim 3D",
   },
   services: {
     eyebrow: "Shërbimet Tona",
     title: "Kujdes i Plotë për Çdo Kilometër",
     subtitle:
-      "Nga reglaji 3D me laser Hunter dhe riparimet e motorit deri te pastrimi DPF, diagnostika OBD dhe karrotreci urgjent.",
+      "Nga kalibrimi 3D me laser Hunter dhe riparimet e motorit deri te pastrimi DPF, diagnostika OBD dhe karrotreci urgjent.",
     viewContactLink: "Rezervo Servis",
     items: [
       {
         id: "alignment",
-        title: "Reglaj 3D me Laser",
+        title: "Kalibrim 3D me Laser",
         shortDescription:
-          "Reglaj preciz 3D me teknologji Hunter Engineering Company me 99.99% saktësi të garantuar.",
+          "Kalibrim preciz 3D me teknologji Hunter Engineering Company me 99.99% saktësi të garantuar.",
         tag: "Kryesor · 99.99%",
         featured: true,
       },
@@ -231,9 +231,9 @@ export const sq: TranslationDictionary = {
       "Faleminderit! Kërkesa juaj u përgatit. Për raste urgjente ose karrotrec, ju lutemi na telefononi direkt.",
   },
   footer: {
-    topPrompt: "Keni nevojë për mekanik ose reglaj 3D në Gostivar?",
+    topPrompt: "Keni nevojë për mekanik ose kalibrim 3D në Gostivar?",
     description:
-      "Auto servis preciz, reglaj 3D me laser Hunter Engineering dhe shërbim karrotrec në Nikolla Parapunov, Gostivar.",
+      "Auto servis preciz, kalibrim 3D me laser Hunter Engineering dhe shërbim karrotrec në Nikolla Parapunov, Gostivar.",
     servicesTitle: "Shërbimet",
     quickLinks: "Servisi",
     hoursTitle: "Orari",
